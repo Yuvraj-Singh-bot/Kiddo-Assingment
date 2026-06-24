@@ -1,0 +1,66 @@
+{
+  "blocks": [
+      {
+        "type": "BANNER_HERO",
+        "imageUrl": "https://picsum.photos/600/250",
+        "action": {
+          "type": "NAVIGATE",
+          "target": "ProductDetail"
+        }
+      },
+    {
+      "type": "PRODUCT_GRID_2X2",
+      "title": "Popular Toys",
+      "products": [
+        {
+          "id": "1",
+          "name": "Toy Car",
+          "price": 499,
+          "imageUrl": "https://picsum.photos/200?1"
+        },
+        {
+          "id": "2",
+          "name": "Robot",
+          "price": 899,
+          "imageUrl": "https://picsum.photos/200?2"
+        },
+        {
+          "id": "3",
+          "name": "Puzzle",
+          "price": 299,
+          "imageUrl": "https://picsum.photos/200?3"
+        },
+        {
+          "id": "4",
+          "name": "Blocks",
+          "price": 599,
+          "imageUrl": "https://picsum.photos/200?4"
+        }
+      ]
+    },
+    {
+      "type": "DYNAMIC_COLLECTION",  
+      "title": "Recommended",
+      "products": [
+        {
+          "id": "5",
+          "name": "Train Set",
+          "price": 799,
+          "imageUrl": "https://picsum.photos/200?5"
+        },
+        {
+          "id": "6",
+          "name": "Doll House",
+          "price": 999,
+          "imageUrl": "https://picsum.photos/200?6"
+        },
+        {
+          "id": "7",
+          "name": "Helicopter",
+          "price": 699,
+          "imageUrl": "https://picsum.photos/200?7"
+        }
+      ]
+    }
+  ]
+}
